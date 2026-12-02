@@ -1,10 +1,13 @@
 {
-  "name": "soundjs",
+  "name": "@catlab/soundjs",
   "npmName": "soundjs",
   "version": "1.1.1",
-  "description": "A JavaScript library that provides a simple API, and powerful features to make working with audio a breeze. Easily ties in audio file loading to PreloadJS.",
+  "description": "CatLab fork. A JavaScript library that provides a simple API, and powerful features to make working with audio a breeze. Easily ties in audio file loading to PreloadJS.",
   "main": "lib/soundjs.js",
   "jsdelivr": "lib/soundjs.min.js",
+  "files": [
+    "lib"
+  ],
   "directories": {
     "doc": "docs",
     "example": "examples",
@@ -21,7 +24,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CreateJS/SoundJS.git"
+    "url": "git+https://github.com/CatLabInteractive/SoundJS.git"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "keywords": [
     "createjs",
